@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Prediction Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Prediction Result</h1>
+
+<p class="salary">
+
+₦ {{ "{:,.2f}".format(prediction) }}
+
+</p>
+
+<a href="/">
+
+<button>
+
+Predict Another Salary
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>
